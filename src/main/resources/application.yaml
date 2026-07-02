@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: todo-app
+  data:
+    mongodb:
+      uri: mongodb://admin:password@mongodb:27017/todo_db?authSource=admin
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework.data.mongodb: INFO

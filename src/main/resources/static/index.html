@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+    <main class="app">
+        <header class="app__header">
+            <h1>My Todos</h1>
+            <p class="app__subtitle">Spring Boot + MongoDB</p>
+        </header>
+
+        <section class="card">
+            <form id="todo-form" class="todo-form" autocomplete="off">
+                <input type="hidden" id="todo-id" />
+                <div class="todo-form__row">
+                    <input
+                        id="todo-title"
+                        class="input"
+                        type="text"
+                        placeholder="What needs to be done?"
+                        maxlength="200"
+                        required
+                    />
+                </div>
+                <div class="todo-form__row">
+                    <textarea
+                        id="todo-description"
+                        class="input input--textarea"
+                        placeholder="Optional description"
+                        maxlength="2000"
+                        rows="2"
+                    ></textarea>
+                </div>
+                <div class="todo-form__actions">
+                    <button type="submit" id="submit-btn" class="btn btn--primary">Add Todo</button>
+                    <button type="button" id="cancel-btn" class="btn btn--ghost" hidden>Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="toolbar">
+                <div class="filters" role="tablist">
+                    <button class="filter is-active" data-filter="all">All</button>
+                    <button class="filter" data-filter="active">Active</button>
+                    <button class="filter" data-filter="completed">Completed</button>
+                </div>
+                <span id="counter" class="counter">0 items</span>
+            </div>
+
+            <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+            <p id="empty-state" class="empty-state" hidden>
+                No todos yet — add your first one above.
+            </p>
+        </section>
+
+        <div id="toast" class="toast" hidden></div>
+    </main>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

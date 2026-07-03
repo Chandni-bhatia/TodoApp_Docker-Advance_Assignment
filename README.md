@@ -131,7 +131,8 @@ Inside Compose, the app uses `SPRING_DATA_MONGODB_URI`. For local runs without D
 
 - Docker 20.10+ (BuildKit enabled)
 - Docker Compose v2
-- 
+- Java 17+ (only if running outside Docker)
+
 ## Assignment Deliverables
 
 | Task | Where |
@@ -140,5 +141,5 @@ Inside Compose, the app uses `SPRING_DATA_MONGODB_URI`. For local runs without D
 | Volume backup & restore | `mongo-backup.tar.gz`, `mongo-backup_new.tar.gz`, evidence PDF |
 | Networking commands | Evidence PDF |
 | Least privilege | `docker-compose.yaml`, `Dockerfile`, evidence PDF |
-| Image scanning | Docker Trivy outputs in evidence PDF |
+| Image scanning | Trivy outputs in evidence PDF |
 | Config audit | `trivy-config-report.txt`, evidence PDF |
